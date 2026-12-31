@@ -1,0 +1,9 @@
+{
+  "name": "redirect-mapper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Match old URLs to new ones and export 301 redirects for a site migration.",
+  "license": "MIT",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" }
+}
